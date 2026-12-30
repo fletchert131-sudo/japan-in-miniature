@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Japan in Miniature</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#063452">
+<style>@CSS@</style></head>
+<body data-page="map">
+<main id="app">
+<section id="atlas" aria-label="Japan map">
+<div id="sea"></div><div id="chart"><img id="land" draggable="false" alt="A miniature Japan from the Okinawa islands to Hokkaido"><canvas id="waves" aria-hidden="true"></canvas></div>
+<div class="scrim"></div><div id="points"></div>
+<div id="cover"><div class="coverTitle"><span>JAPAN</span><div class="seal" lang="ja">日本</div></div><p>Choose a destination</p></div>
+<div id="mapActions"><button class="paper" id="motion" data-action="motion"></button><button class="paper" id="list" data-action="list"></button></div>
+
+</section>
+<div id="studio"></div>
+<div id="fallback"></div>
+<div id="contact"><i></i></div><canvas id="gl" aria-hidden="true"></canvas>
+<div id="clouds" aria-hidden="true"></div>
+<header id="bar"><div class="origin"><button id="home" data-action="home" aria-label="Japan map"></button><button id="back" data-action="back"></button></div>
+<div class="tools"><button hidden data-action="motion" id="cityMotion" aria-label="Pause motion"></button><button data-action="audio" aria-label="Turn sound on" id="sound"></button><button data-action="trip" id="trip"></button><button data-action="full" aria-label="Enter full screen" id="full"></button></div></header>
+<section id="model" class="pane" aria-label="Destination miniature" inert>
+<div id="object" tabindex="0" role="group" aria-label="Turn the model using left and right arrows"></div>
+<div id="info" class="txt"></div><div id="spots"></div><div id="note" hidden></div>
+<div class="foot"><nav id="pager"></nav><div id="turn"></div><div id="dial"></div></div>
+</section>
+<section id="view" class="pane" aria-label="Inside the destination" inert><div class="shade"></div><div id="details" class="txt"></div><div id="goNext"></div></section>
+<button id="skip" hidden data-action="skip">Skip intro</button>
+
+<dialog id="drawer"><div id="drawerContent"></div></dialog>
+<div id="status" role="status" aria-live="polite" class="sr"></div>
+</main>
+<script>window.ART=@ART@</script>
+<script>@JS@</script>
+<!--@LICENSE@-->
+</body></html>

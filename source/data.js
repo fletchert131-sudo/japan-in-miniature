@@ -1,0 +1,37 @@
+export const places=[
+{key:'tokyo',title:'Tokyo',jp:'東京',region:'Kantō',x:.713,y:.496,px:1,py:1,
+ description:'Trains weave between the rooftops. As the signs light up, join the crowd at Shibuya Crossing.',
+ stop:'Shibuya Crossing',look:'Enter Shibuya',local:'渋谷',pin:[.497,.557],hour:20,theme:'City lights',
+ titleIn:'Shibuya Crossing',tip:'Leave Shibuya Station by the Hachikō exit. Wait by the bronze dog, then take the diagonal crossing towards Center Gai.',
+ link:'https://www.japan.travel/en/spot/2177/',note:[.234,.258,'Tokyo Tower','Look up from Shiba Park or take in the city from the Main Deck, 150 metres above the streets.','https://www.japan.travel/en/spot/1709/']},
+{key:'fuji',title:'Mt. Fuji',jp:'富士山',region:'Yamanashi',x:.613,y:.472,px:-1,py:-1,
+ description:'At the foot of Japan’s highest peak, boats slip past cherry trees along the shore of Lake Kawaguchi.',
+ stop:'Lake Kawaguchi',look:'Visit the lake',local:'河口湖',pin:[.646,.523],hour:7,theme:'First light',
+ titleIn:'Lake Kawaguchi',tip:'Walk the north shore early in the morning. On a still day you can see a second Fuji in the water before the clouds roll in.',
+ link:'https://www.japan.travel/en/itineraries/fuji-five-lakes-itinerary/',note:[.22,.334,'Chureito Pagoda','For the famous view of Fuji behind the pagoda, head away from the lake to Arakurayama Sengen Park in Fujiyoshida.','https://www.japan.travel/en/spot/1334/']},
+{key:'niseko',title:'Niseko',jp:'ニセコ',region:'Hokkaido',x:.798,y:.168,px:-1,py:0,
+ description:'Snow settles on the birches in Hokkaido. Ride up through the trees for a view across the valley to Mount Yotei.',
+ stop:'Grand Hirafu',look:'Ski Hirafu',local:'比羅夫',pin:[.396,.356],hour:9,theme:'Powder snow',
+ titleIn:'Grand Hirafu',tip:'Ride above Hirafu on a clear morning. Look across the valley for Mount Yotei, the snow-covered cone locals call Ezo Fuji.',
+ link:'https://www.japan.travel/en/experiences-in-japan/336/',note:[.215,.51,'Ski school','First visit to the snow? Grand Hirafu’s ski school offers lessons for beginners as well as experienced skiers and snowboarders.','https://www.japan.travel/en/experiences-in-japan/336/']},
+{key:'okinawa',title:'Okinawa',jp:'沖縄',region:'Kerama Islands',x:.067,y:.885,px:1,py:-1,
+ description:'A ferry from Naha takes you to Zamami. Above the water, red-tiled roofs. Below it, coral gardens and green turtles.',
+ stop:'Zamami Island',look:'Dive below',local:'座間味島',pin:[.55,.73],hour:12,theme:'Coral reefs',
+ titleIn:'Zamami Island',tip:'Take the express ferry from Naha, then the local bus to Ama Beach. Watch for sea turtles in the shallows and give them space.',
+ link:'https://visitokinawajapan.com/destinations/kerama-islands/zamami-island/',note:[.655,.355,'Zamami Port','The express ferry from Naha takes about 50 minutes. From the port, local buses serve Ama and Furuzamami beaches.','https://visitokinawajapan.com/destinations/kerama-islands/zamami-island/']}]
+export const icons={
+  back:'M21 12H3m7-7-7 7 7 7',next:'M3 12h18m-7-7 7 7-7 7',
+  exit:'M5 19 19 5M6 5h13v13',close:'M5 5l14 14M19 5 5 19',save:'M5 3h14v18l-7-5-7 5V3Z',
+  map:'m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16',chev:'M6 9l6 6 6-6',
+  expand:'M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5',collapse:'M9 4v5H4m11-5v5h5m0 6h-5v5m-6 0v-5H4',
+  plus:'M12 5v14M5 12h14',minus:'M5 12h14',check:'M3 12l6 6 12-12',
+  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6 5 19',moon:'M20.5 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z',
+  turn:'M5 8C-1 11 2 16 12 16c10 0 13-5 7-8M9 13l3 3-3 3M9 5h6l2 5H7z',
+  plane:'m21 4-7 17-4-7-7-4zM10 14 21 4',
+  play:'m6 4 13 8-13 8Z',scroll:'M12 2a7 7 0 0 0-7 7v6a7 7 0 1 0 14 0V9a7 7 0 0 0-7-7ZM12 7v4',
+  stop:'M5 5h14v14H5z',replay:'M3 11a9 9 0 1 1 3 8M3 4v7h7',
+  speaker:'M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14',
+  mute:'M3 9h4l5-5v16l-5-5H3zM16 10l5 5M16 15l5-5',
+}
+export const icon=(n,size=22)=>`<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="${n==='play'||n==='stop'?'currentColor':'none'}" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[n]}"/></svg>`
+export const logo=`<svg viewBox="0 0 56 56" aria-hidden="true" class="sunmark"><circle cx="28" cy="28" r="27" fill="#f6402a"/><path d="M1 32c17 0 18-16 23-16h8c3 0 10 16 23 16M2 37h52M5 42h46" fill="none" stroke="white" stroke-width="3.5"/><path d="M21 22l5 1 2-3 3 4 5-3-5-5h-7z" fill="white"/></svg>`
